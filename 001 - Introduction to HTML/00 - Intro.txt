@@ -1,0 +1,55 @@
+HTML - Hypertext Markup Language	
+Hypertext refers to hyperlinks
+Markup refers to html tags
+
+Notes:
+
+1. Heading Elements
+Tags refer to anything within angle brackets:
+Opening tag <>
+Closing tag </>
+
+Example: <h1> is an Opening tag and </h1> is a corresponding closing tag
+
+Element refers to the complete tag and whatever it encloses
+Example: <h1> Hello </h1>
+
+Heading elements serve to create a hierarchy similar to a book's table of contents. For example, a Level 1 heading corresponds to the main title, Level 2 headings correspond to chapters, Level 3 headings to sections within chapters, and so forth. This hierarchy helps organize content logically and semantically.
+
+HTML defines six levels of headings: <h1> through <h6>. There is no <h7> or beyond. The structure for all heading levels is the same: an opening tag <hN> and a corresponding closing tag </hN>, where N is the heading level number. For example:
+
+<h1>Heading Level 1</h1>
+<h2>Heading Level 2</h2>
+...
+<h6>Heading Level 6</h6>
+
+Preview website: Right click on code editor then show live preview
+
+Conventions:
+* Do not skip a level, like going from header 1 to header 3
+* Do not have more than one h1
+
+These will not break the code but just a convention
+
+2. Paragraph tag
+<p> </p>
+We need paragraph tag so that paragraphs are separated properly
+
+Useful for people who use accessibility features. The automated reader can distinguish paragraphs and take pauses accordingly.
+
+Lorem Ipsum is just placeholder text for viewing purpose to replicate natural text and it's variations. It is in Latin. It comes from Latin classical literature by Cicero. We can access it on lipsum.com. It has been used since the 1500s when newspapers were being printed.
+
+3. HTML Void elements - horizontal rule and break element
+Non void elements have content in between such as paragraph tag.
+Void elements are a single tag.
+Void element forbid content being used. They look different as well. Example: <hr />
+Here the forward slash is before the closing angle bracket
+
+Horizontal line is a line drawn horizontally that splits the web page into two different sections visually
+
+Another void element is the break element. Example: <br />
+
+Tips: To separate paragraphs, use paragraphs tag and not break tags. This ensures it is read correctly when using accessibility features.
+Break element ensures separate lines.
+
+Void elements can also be represented as <br> or <hr> omitting the /. It is also valid. Use first option for convention purpose.

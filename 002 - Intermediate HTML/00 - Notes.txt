@@ -1,0 +1,62 @@
+1. Lists
+Unordered Lists: Organise items in a bullet points	
+ <ul>
+	<li> List Item </li>
+	<li> List Item </li>
+ </ul>
+
+Ordered Lists: Organise items sequentially
+
+<ul>
+	<li>Item 1</li>
+	<li>Item 2</li>	
+</ul>
+
+2. Nesting and Indentation
+We have seen how we can nest list elements inside an unordered or ordered list
+We can also nest a list inside another list. We do that by inserting an ordered or unordered list after the text part of the list element. The nested list will be part of the list element.
+<li>
+	List Item
+		<ul>
+			<li> </li>
+			<li> </li>
+		</ul>
+</li>
+
+Indentation helps us figure out the hierarchy just by looking at the code, if not indented, then it can be difficult.
+
+3. Anchor elements
+Attributes add additional information to a HTML element
+<tag attribute=value> content </tag>
+
+Multiple attributes can also be there
+<tag attribute=value anotherAttribute=anotherValue> content </tag>
+
+There are global attributes that every single element has access to 
+Example: draggable=True 
+Example: draggable=False
+
+Similarly there are specific attributes that are applicable to only certain elements as well
+Example: href="https://google.com"
+
+Anchor elements allow to create hyperlinks
+Example: <a>This is a link</a>
+However this is not an active hyperlink
+To make it a hyperlink, we need to add an attribute inside the opening tag after the name of the tag
+Example: <a href="https://google.com"> This is a link </a>
+
+Double quotes are treated slightly different in code. This is to differentiate text from reserved words like href.
+
+4. Image elements
+It is a void element or self closing tag
+<img/>
+With attributes:
+<img src=""/>
+Example: <img src="https://picsum.com/200"/>
+200 refers to the size of the image, 200 by 200 pixels
+Picsum is like lorem ipsum but for photos
+Gives random image from it's database
+
+<img src="" alt=""/>
+alt is alternate text description for those who want to know what time image is use when using accessibility features
+Extension not for coding: Silktide
